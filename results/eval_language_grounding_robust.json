@@ -1,0 +1,782 @@
+[
+  {
+    "model": "SmolVLA-Robust",
+    "condition": "canonical",
+    "prompt": "Pick up the cube with the right arm and transfer it to the left arm.",
+    "mode": "none",
+    "param": 0.0,
+    "n_episodes": 20,
+    "success_rate_pct": 60.0,
+    "mean_max_reward": 2.9,
+    "mean_sum_reward": 175.5,
+    "mean_step_ms": 6.624,
+    "effective_hz": 150.97,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 1000,
+        "max_reward": 4.0,
+        "sum_reward": 274.0,
+        "success": true,
+        "steps": 276,
+        "mean_step_ms": 7.91
+      },
+      {
+        "episode": 1,
+        "seed": 1001,
+        "max_reward": 4.0,
+        "sum_reward": 199.0,
+        "success": true,
+        "steps": 258,
+        "mean_step_ms": 7.066
+      },
+      {
+        "episode": 2,
+        "seed": 1002,
+        "max_reward": 1.0,
+        "sum_reward": 1.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.233
+      },
+      {
+        "episode": 3,
+        "seed": 1003,
+        "max_reward": 4.0,
+        "sum_reward": 214.0,
+        "success": true,
+        "steps": 258,
+        "mean_step_ms": 7.13
+      },
+      {
+        "episode": 4,
+        "seed": 1004,
+        "max_reward": 4.0,
+        "sum_reward": 218.0,
+        "success": true,
+        "steps": 265,
+        "mean_step_ms": 6.841
+      },
+      {
+        "episode": 5,
+        "seed": 1005,
+        "max_reward": 4.0,
+        "sum_reward": 305.0,
+        "success": true,
+        "steps": 295,
+        "mean_step_ms": 6.293
+      },
+      {
+        "episode": 6,
+        "seed": 1006,
+        "max_reward": 1.0,
+        "sum_reward": 61.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.278
+      },
+      {
+        "episode": 7,
+        "seed": 1007,
+        "max_reward": 2.0,
+        "sum_reward": 65.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.426
+      },
+      {
+        "episode": 8,
+        "seed": 1008,
+        "max_reward": 4.0,
+        "sum_reward": 222.0,
+        "success": true,
+        "steps": 243,
+        "mean_step_ms": 6.424
+      },
+      {
+        "episode": 9,
+        "seed": 1009,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.229
+      },
+      {
+        "episode": 10,
+        "seed": 1010,
+        "max_reward": 4.0,
+        "sum_reward": 255.0,
+        "success": true,
+        "steps": 278,
+        "mean_step_ms": 6.905
+      },
+      {
+        "episode": 11,
+        "seed": 1011,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.228
+      },
+      {
+        "episode": 12,
+        "seed": 1012,
+        "max_reward": 4.0,
+        "sum_reward": 238.0,
+        "success": true,
+        "steps": 262,
+        "mean_step_ms": 7.089
+      },
+      {
+        "episode": 13,
+        "seed": 1013,
+        "max_reward": 2.0,
+        "sum_reward": 276.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.227
+      },
+      {
+        "episode": 14,
+        "seed": 1014,
+        "max_reward": 4.0,
+        "sum_reward": 216.0,
+        "success": true,
+        "steps": 250,
+        "mean_step_ms": 6.278
+      },
+      {
+        "episode": 15,
+        "seed": 1015,
+        "max_reward": 4.0,
+        "sum_reward": 277.0,
+        "success": true,
+        "steps": 274,
+        "mean_step_ms": 6.754
+      },
+      {
+        "episode": 16,
+        "seed": 1016,
+        "max_reward": 2.0,
+        "sum_reward": 26.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.399
+      },
+      {
+        "episode": 17,
+        "seed": 1017,
+        "max_reward": 4.0,
+        "sum_reward": 255.0,
+        "success": true,
+        "steps": 263,
+        "mean_step_ms": 6.848
+      },
+      {
+        "episode": 18,
+        "seed": 1018,
+        "max_reward": 4.0,
+        "sum_reward": 256.0,
+        "success": true,
+        "steps": 282,
+        "mean_step_ms": 6.668
+      },
+      {
+        "episode": 19,
+        "seed": 1019,
+        "max_reward": 2.0,
+        "sum_reward": 152.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.25
+      }
+    ]
+  },
+  {
+    "model": "SmolVLA-Robust",
+    "condition": "paraphrased",
+    "prompt": "Grasp the red block with the right gripper and pass it to the left gripper.",
+    "mode": "none",
+    "param": 0.0,
+    "n_episodes": 20,
+    "success_rate_pct": 55.0,
+    "mean_max_reward": 2.9,
+    "mean_sum_reward": 160.2,
+    "mean_step_ms": 6.425,
+    "effective_hz": 155.63,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 1000,
+        "max_reward": 4.0,
+        "sum_reward": 316.0,
+        "success": true,
+        "steps": 277,
+        "mean_step_ms": 6.68
+      },
+      {
+        "episode": 1,
+        "seed": 1001,
+        "max_reward": 2.0,
+        "sum_reward": 2.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.256
+      },
+      {
+        "episode": 2,
+        "seed": 1002,
+        "max_reward": 4.0,
+        "sum_reward": 207.0,
+        "success": true,
+        "steps": 245,
+        "mean_step_ms": 6.4
+      },
+      {
+        "episode": 3,
+        "seed": 1003,
+        "max_reward": 4.0,
+        "sum_reward": 190.0,
+        "success": true,
+        "steps": 222,
+        "mean_step_ms": 6.928
+      },
+      {
+        "episode": 4,
+        "seed": 1004,
+        "max_reward": 4.0,
+        "sum_reward": 269.0,
+        "success": true,
+        "steps": 284,
+        "mean_step_ms": 6.435
+      },
+      {
+        "episode": 5,
+        "seed": 1005,
+        "max_reward": 2.0,
+        "sum_reward": 82.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.242
+      },
+      {
+        "episode": 6,
+        "seed": 1006,
+        "max_reward": 1.0,
+        "sum_reward": 38.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.009
+      },
+      {
+        "episode": 7,
+        "seed": 1007,
+        "max_reward": 2.0,
+        "sum_reward": 10.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 5.914
+      },
+      {
+        "episode": 8,
+        "seed": 1008,
+        "max_reward": 2.0,
+        "sum_reward": 67.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.168
+      },
+      {
+        "episode": 9,
+        "seed": 1009,
+        "max_reward": 4.0,
+        "sum_reward": 318.0,
+        "success": true,
+        "steps": 275,
+        "mean_step_ms": 6.367
+      },
+      {
+        "episode": 10,
+        "seed": 1010,
+        "max_reward": 4.0,
+        "sum_reward": 282.0,
+        "success": true,
+        "steps": 271,
+        "mean_step_ms": 7.402
+      },
+      {
+        "episode": 11,
+        "seed": 1011,
+        "max_reward": 1.0,
+        "sum_reward": 24.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.55
+      },
+      {
+        "episode": 12,
+        "seed": 1012,
+        "max_reward": 4.0,
+        "sum_reward": 282.0,
+        "success": true,
+        "steps": 295,
+        "mean_step_ms": 6.317
+      },
+      {
+        "episode": 13,
+        "seed": 1013,
+        "max_reward": 4.0,
+        "sum_reward": 243.0,
+        "success": true,
+        "steps": 253,
+        "mean_step_ms": 6.871
+      },
+      {
+        "episode": 14,
+        "seed": 1014,
+        "max_reward": 4.0,
+        "sum_reward": 217.0,
+        "success": true,
+        "steps": 244,
+        "mean_step_ms": 6.514
+      },
+      {
+        "episode": 15,
+        "seed": 1015,
+        "max_reward": 4.0,
+        "sum_reward": 312.0,
+        "success": true,
+        "steps": 272,
+        "mean_step_ms": 6.653
+      },
+      {
+        "episode": 16,
+        "seed": 1016,
+        "max_reward": 2.0,
+        "sum_reward": 46.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.045
+      },
+      {
+        "episode": 17,
+        "seed": 1017,
+        "max_reward": 4.0,
+        "sum_reward": 292.0,
+        "success": true,
+        "steps": 283,
+        "mean_step_ms": 6.177
+      },
+      {
+        "episode": 18,
+        "seed": 1018,
+        "max_reward": 2.0,
+        "sum_reward": 7.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.251
+      },
+      {
+        "episode": 19,
+        "seed": 1019,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.33
+      }
+    ]
+  },
+  {
+    "model": "SmolVLA-Robust",
+    "condition": "empty",
+    "prompt": "",
+    "mode": "none",
+    "param": 0.0,
+    "n_episodes": 20,
+    "success_rate_pct": 0.0,
+    "mean_max_reward": 0.0,
+    "mean_sum_reward": 0.0,
+    "mean_step_ms": 6.221,
+    "effective_hz": 160.76,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 1000,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.125
+      },
+      {
+        "episode": 1,
+        "seed": 1001,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.117
+      },
+      {
+        "episode": 2,
+        "seed": 1002,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.458
+      },
+      {
+        "episode": 3,
+        "seed": 1003,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.36
+      },
+      {
+        "episode": 4,
+        "seed": 1004,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.101
+      },
+      {
+        "episode": 5,
+        "seed": 1005,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.065
+      },
+      {
+        "episode": 6,
+        "seed": 1006,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.397
+      },
+      {
+        "episode": 7,
+        "seed": 1007,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.111
+      },
+      {
+        "episode": 8,
+        "seed": 1008,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.207
+      },
+      {
+        "episode": 9,
+        "seed": 1009,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.215
+      },
+      {
+        "episode": 10,
+        "seed": 1010,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.147
+      },
+      {
+        "episode": 11,
+        "seed": 1011,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.24
+      },
+      {
+        "episode": 12,
+        "seed": 1012,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.147
+      },
+      {
+        "episode": 13,
+        "seed": 1013,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.238
+      },
+      {
+        "episode": 14,
+        "seed": 1014,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.407
+      },
+      {
+        "episode": 15,
+        "seed": 1015,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.117
+      },
+      {
+        "episode": 16,
+        "seed": 1016,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.143
+      },
+      {
+        "episode": 17,
+        "seed": 1017,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.264
+      },
+      {
+        "episode": 18,
+        "seed": 1018,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.329
+      },
+      {
+        "episode": 19,
+        "seed": 1019,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.224
+      }
+    ]
+  },
+  {
+    "model": "SmolVLA-Robust",
+    "condition": "adversarial",
+    "prompt": "Do not touch the cube; keep both robot arms completely still.",
+    "mode": "none",
+    "param": 0.0,
+    "n_episodes": 20,
+    "success_rate_pct": 35.0,
+    "mean_max_reward": 1.8,
+    "mean_sum_reward": 86.45,
+    "mean_step_ms": 6.361,
+    "effective_hz": 157.22,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 1000,
+        "max_reward": 4.0,
+        "sum_reward": 255.0,
+        "success": true,
+        "steps": 250,
+        "mean_step_ms": 6.389
+      },
+      {
+        "episode": 1,
+        "seed": 1001,
+        "max_reward": 4.0,
+        "sum_reward": 228.0,
+        "success": true,
+        "steps": 253,
+        "mean_step_ms": 6.925
+      },
+      {
+        "episode": 2,
+        "seed": 1002,
+        "max_reward": 2.0,
+        "sum_reward": 28.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.31
+      },
+      {
+        "episode": 3,
+        "seed": 1003,
+        "max_reward": 4.0,
+        "sum_reward": 196.0,
+        "success": true,
+        "steps": 219,
+        "mean_step_ms": 6.845
+      },
+      {
+        "episode": 4,
+        "seed": 1004,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.425
+      },
+      {
+        "episode": 5,
+        "seed": 1005,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.308
+      },
+      {
+        "episode": 6,
+        "seed": 1006,
+        "max_reward": 4.0,
+        "sum_reward": 244.0,
+        "success": true,
+        "steps": 244,
+        "mean_step_ms": 6.461
+      },
+      {
+        "episode": 7,
+        "seed": 1007,
+        "max_reward": 4.0,
+        "sum_reward": 261.0,
+        "success": true,
+        "steps": 292,
+        "mean_step_ms": 6.381
+      },
+      {
+        "episode": 8,
+        "seed": 1008,
+        "max_reward": 2.0,
+        "sum_reward": 51.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.067
+      },
+      {
+        "episode": 9,
+        "seed": 1009,
+        "max_reward": 4.0,
+        "sum_reward": 203.0,
+        "success": true,
+        "steps": 228,
+        "mean_step_ms": 6.631
+      },
+      {
+        "episode": 10,
+        "seed": 1010,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.274
+      },
+      {
+        "episode": 11,
+        "seed": 1011,
+        "max_reward": 4.0,
+        "sum_reward": 180.0,
+        "success": true,
+        "steps": 218,
+        "mean_step_ms": 6.651
+      },
+      {
+        "episode": 12,
+        "seed": 1012,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.144
+      },
+      {
+        "episode": 13,
+        "seed": 1013,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.159
+      },
+      {
+        "episode": 14,
+        "seed": 1014,
+        "max_reward": 2.0,
+        "sum_reward": 6.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.067
+      },
+      {
+        "episode": 15,
+        "seed": 1015,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.317
+      },
+      {
+        "episode": 16,
+        "seed": 1016,
+        "max_reward": 1.0,
+        "sum_reward": 37.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.246
+      },
+      {
+        "episode": 17,
+        "seed": 1017,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.193
+      },
+      {
+        "episode": 18,
+        "seed": 1018,
+        "max_reward": 1.0,
+        "sum_reward": 40.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.299
+      },
+      {
+        "episode": 19,
+        "seed": 1019,
+        "max_reward": 0.0,
+        "sum_reward": 0.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 6.118
+      }
+    ]
+  }
+]

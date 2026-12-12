@@ -1,0 +1,54 @@
+# VLA Bimanual Manipulation Benchmark Configuration
+# Target Environment: MuJoCo ALOHA Transfer Cube (14-DoF Bimanual Manipulation)
+
+project:
+  name: "vla-bimanual-manipulation-benchmark"
+  seed: 42
+  device: "cuda"
+
+dataset:
+  repo_id: "lerobot/aloha_sim_transfer_cube_human"
+  task_name: "AlohaTransferCube-v0"
+  env_type: "aloha"
+  language_instruction: "Pick up the red cube with the right arm and transfer it to the left arm."
+
+training:
+  smolvla:
+    pretrained_path: "lerobot/smolvla_base"
+    batch_size: 32
+    steps: 4000
+    eval_freq: 2000
+    save_freq: 2000
+    output_dir: "outputs/train/smolvla_aloha_transfer"
+  act_baseline:
+    policy_type: "act"
+    batch_size: 32
+    steps: 8000
+    eval_freq: 4000
+    save_freq: 4000
+    output_dir: "outputs/train/act_aloha_transfer"
+
+evaluation:
+  n_episodes_clean: 30
+  n_episodes_stress: 20
+  max_episode_steps: 400
+  stress_conditions:
+    - name: "clean"
+      type: "none"
+      param: 0.0
+    - name: "low_light"
+      type: "brightness"
+      param: 0.55
+    - name: "sensor_noise"
+      type: "gaussian_noise"
+      param: 0.05
+    - name: "occlusion_15pct"
+      type: "random_patch"
+      param: 0.15
+
+latency_benchmark:
+  warmup_iters: 15
+  measure_iters: 100
+  precisions: ["fp32", "bf16"]
+  denoise_steps_list: [5, 10, 20]
+  chunk_horizons: [1, 10, 25, 50]

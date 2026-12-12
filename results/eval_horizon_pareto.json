@@ -1,0 +1,51 @@
+[
+  {
+    "model": "SmolVLA (S=5)",
+    "chunk_horizon": 50,
+    "success_rate_pct": 60.0,
+    "mean_max_reward": 2.7,
+    "mean_sum_reward": 162.3
+  },
+  {
+    "model": "SmolVLA (S=5)",
+    "chunk_horizon": 25,
+    "success_rate_pct": 30.0,
+    "mean_max_reward": 2.0,
+    "mean_sum_reward": 128.8
+  },
+  {
+    "model": "SmolVLA (S=5)",
+    "chunk_horizon": 10,
+    "success_rate_pct": 30.0,
+    "mean_max_reward": 2.15,
+    "mean_sum_reward": 117.75
+  },
+  {
+    "model": "ACT",
+    "chunk_horizon": 100,
+    "success_rate_pct": 40.0,
+    "mean_max_reward": 2.6,
+    "mean_sum_reward": 173.75
+  },
+  {
+    "model": "ACT",
+    "chunk_horizon": 50,
+    "success_rate_pct": 45.0,
+    "mean_max_reward": 2.75,
+    "mean_sum_reward": 169.35
+  },
+  {
+    "model": "ACT",
+    "chunk_horizon": 25,
+    "success_rate_pct": 5.0,
+    "mean_max_reward": 1.4,
+    "mean_sum_reward": 98.15
+  },
+  {
+    "model": "ACT",
+    "chunk_horizon": 10,
+    "success_rate_pct": 0.0,
+    "mean_max_reward": 0.55,
+    "mean_sum_reward": 19.45
+  }
+]

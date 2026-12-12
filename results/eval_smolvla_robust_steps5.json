@@ -1,0 +1,197 @@
+[
+  {
+    "model": "SmolVLA-Rob_S5",
+    "condition": "clean",
+    "prompt": "Pick up the cube with the right arm and transfer it to the left arm.",
+    "mode": "none",
+    "param": 0.0,
+    "n_episodes": 20,
+    "success_rate_pct": 70.0,
+    "mean_max_reward": 3.3,
+    "mean_sum_reward": 220.5,
+    "mean_step_ms": 4.499,
+    "effective_hz": 222.25,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 1000,
+        "max_reward": 4.0,
+        "sum_reward": 288.0,
+        "success": true,
+        "steps": 297,
+        "mean_step_ms": 4.437
+      },
+      {
+        "episode": 1,
+        "seed": 1001,
+        "max_reward": 4.0,
+        "sum_reward": 209.0,
+        "success": true,
+        "steps": 253,
+        "mean_step_ms": 4.894
+      },
+      {
+        "episode": 2,
+        "seed": 1002,
+        "max_reward": 4.0,
+        "sum_reward": 273.0,
+        "success": true,
+        "steps": 296,
+        "mean_step_ms": 4.41
+      },
+      {
+        "episode": 3,
+        "seed": 1003,
+        "max_reward": 4.0,
+        "sum_reward": 282.0,
+        "success": true,
+        "steps": 291,
+        "mean_step_ms": 4.464
+      },
+      {
+        "episode": 4,
+        "seed": 1004,
+        "max_reward": 4.0,
+        "sum_reward": 230.0,
+        "success": true,
+        "steps": 288,
+        "mean_step_ms": 4.441
+      },
+      {
+        "episode": 5,
+        "seed": 1005,
+        "max_reward": 4.0,
+        "sum_reward": 224.0,
+        "success": true,
+        "steps": 245,
+        "mean_step_ms": 4.471
+      },
+      {
+        "episode": 6,
+        "seed": 1006,
+        "max_reward": 1.0,
+        "sum_reward": 65.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.418
+      },
+      {
+        "episode": 7,
+        "seed": 1007,
+        "max_reward": 2.0,
+        "sum_reward": 54.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.414
+      },
+      {
+        "episode": 8,
+        "seed": 1008,
+        "max_reward": 2.0,
+        "sum_reward": 257.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.478
+      },
+      {
+        "episode": 9,
+        "seed": 1009,
+        "max_reward": 4.0,
+        "sum_reward": 296.0,
+        "success": true,
+        "steps": 286,
+        "mean_step_ms": 4.571
+      },
+      {
+        "episode": 10,
+        "seed": 1010,
+        "max_reward": 4.0,
+        "sum_reward": 252.0,
+        "success": true,
+        "steps": 279,
+        "mean_step_ms": 4.594
+      },
+      {
+        "episode": 11,
+        "seed": 1011,
+        "max_reward": 1.0,
+        "sum_reward": 44.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.502
+      },
+      {
+        "episode": 12,
+        "seed": 1012,
+        "max_reward": 4.0,
+        "sum_reward": 286.0,
+        "success": true,
+        "steps": 295,
+        "mean_step_ms": 4.547
+      },
+      {
+        "episode": 13,
+        "seed": 1013,
+        "max_reward": 4.0,
+        "sum_reward": 330.0,
+        "success": true,
+        "steps": 285,
+        "mean_step_ms": 4.472
+      },
+      {
+        "episode": 14,
+        "seed": 1014,
+        "max_reward": 4.0,
+        "sum_reward": 188.0,
+        "success": true,
+        "steps": 238,
+        "mean_step_ms": 4.491
+      },
+      {
+        "episode": 15,
+        "seed": 1015,
+        "max_reward": 4.0,
+        "sum_reward": 282.0,
+        "success": true,
+        "steps": 271,
+        "mean_step_ms": 4.756
+      },
+      {
+        "episode": 16,
+        "seed": 1016,
+        "max_reward": 2.0,
+        "sum_reward": 234.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.405
+      },
+      {
+        "episode": 17,
+        "seed": 1017,
+        "max_reward": 4.0,
+        "sum_reward": 260.0,
+        "success": true,
+        "steps": 291,
+        "mean_step_ms": 4.472
+      },
+      {
+        "episode": 18,
+        "seed": 1018,
+        "max_reward": 4.0,
+        "sum_reward": 297.0,
+        "success": true,
+        "steps": 292,
+        "mean_step_ms": 4.428
+      },
+      {
+        "episode": 19,
+        "seed": 1019,
+        "max_reward": 2.0,
+        "sum_reward": 59.0,
+        "success": false,
+        "steps": 300,
+        "mean_step_ms": 4.322
+      }
+    ]
+  }
+]
